@@ -1,0 +1,453 @@
+{
+  "guild_id": 1328594228787413044,
+  "guild_name": "SleepCast",
+  "updated_utc": "2026-06-01T01:22:52.037807+00:00",
+  "users": {
+    "1123128518377746464": {
+      "user_id": 1123128518377746464,
+      "username": "soulesseyes",
+      "display_name": "SoullessEyes",
+      "updated_utc": "2026-06-01T01:17:29.950700+00:00",
+      "last_event": "voice_self_mute",
+      "last_reason": "self_mute=True",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 0,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T18:53:14.328461+00:00",
+          "event_type": "message_create",
+          "reason": "tesst",
+          "moderator_id": null,
+          "channel_id": 1340109362949001277,
+          "message_id": 1510717812644118690
+        },
+        {
+          "timestamp_utc": "2026-05-31T18:53:24.849853+00:00",
+          "event_type": "message_edit",
+          "reason": "Before: tesst\nAfter: test",
+          "moderator_id": null,
+          "channel_id": 1340109362949001277,
+          "message_id": 1510717812644118690
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:16:02.917852+00:00",
+          "event_type": "message_edit",
+          "reason": "Before: test\nAfter: testww",
+          "moderator_id": null,
+          "channel_id": 1340109362949001277,
+          "message_id": 1510723524443111504
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:16:27.626863+00:00",
+          "event_type": "message_delete",
+          "reason": "testww",
+          "moderator_id": null,
+          "channel_id": 1340109362949001277,
+          "message_id": 1510723524443111504
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:27:50.247957+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:28:10.651455+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:28:42.454297+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:41:48.048852+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:42:13.380618+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:51:21.114693+00:00",
+          "event_type": "spam_detection",
+          "reason": "User sent 7 messages in 8 seconds.",
+          "moderator_id": null,
+          "channel_id": 1380977161514782720,
+          "message_id": 1510732438006136923
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:17:04.089934+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:17:17.711351+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:22:34.992094+00:00",
+          "event_type": "voice_self_mute",
+          "reason": "self_mute=False",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:24:04.427350+00:00",
+          "event_type": "voice_stream",
+          "reason": "streaming=True",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:25:21.352598+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:35:50.777725+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Sleepy VC 1",
+          "moderator_id": null,
+          "channel_id": 1380978499010957422,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:36:03.297737+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Sleepy VC 1",
+          "moderator_id": null,
+          "channel_id": 1380978499010957422,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-06-01T01:17:29.950700+00:00",
+          "event_type": "voice_self_mute",
+          "reason": "self_mute=True",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        }
+      ]
+    },
+    "1510723951276589176": {
+      "user_id": 1510723951276589176,
+      "updated_utc": "2026-05-31T19:18:02.642993+00:00",
+      "last_event": "channel_delete_audit",
+      "last_reason": "No reason provided",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 0,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T19:17:37.799263+00:00",
+          "event_type": "channel_create_audit",
+          "reason": "No reason provided",
+          "moderator_id": 1123128518377746464,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:18:02.642993+00:00",
+          "event_type": "channel_delete_audit",
+          "reason": "No reason provided",
+          "moderator_id": 1123128518377746464,
+          "channel_id": null,
+          "message_id": null
+        }
+      ]
+    },
+    "1510508298141700217": {
+      "user_id": 1510508298141700217,
+      "username": "Sleepy Co",
+      "display_name": "Sleepy Co",
+      "updated_utc": "2026-06-01T01:22:52.015379+00:00",
+      "last_event": "voice_leave",
+      "last_reason": "Left Sleepy VC 1",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 0,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T19:43:41.874777+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:44:24.276305+00:00",
+          "event_type": "member_update",
+          "reason": "No reason provided",
+          "moderator_id": 1123128518377746464,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:44:24.501127+00:00",
+          "event_type": "voice_server_deafen",
+          "reason": "server_deaf=True",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:53:10.417210+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:58:43.624819+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:01:48.988367+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:03:19.317409+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:04:58.067611+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:06:12.307472+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:11:56.615105+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:13:17.181623+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:14:59.902850+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:16:29.648722+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:16:39.309953+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:17:47.417753+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:22:32.224499+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-06-01T01:16:18.601752+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Sleepy VC 1",
+          "moderator_id": null,
+          "channel_id": 1380978499010957422,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-06-01T01:22:52.015379+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Sleepy VC 1",
+          "moderator_id": null,
+          "channel_id": 1380978499010957422,
+          "message_id": null
+        }
+      ]
+    },
+    "810540985032900648": {
+      "user_id": 810540985032900648,
+      "username": "Musico",
+      "display_name": "Musico",
+      "updated_utc": "2026-05-31T19:49:47.266765+00:00",
+      "last_event": "kick",
+      "last_reason": "No reason provided",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 1,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T19:49:46.981173+00:00",
+          "event_type": "roles_removed",
+          "reason": "Musico",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:49:47.148483+00:00",
+          "event_type": "member_remove",
+          "reason": "Member left server",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T19:49:47.266765+00:00",
+          "event_type": "kick",
+          "reason": "No reason provided",
+          "moderator_id": 1123128518377746464,
+          "channel_id": null,
+          "message_id": null
+        }
+      ]
+    },
+    "1380977161514782720": {
+      "user_id": 1380977161514782720,
+      "updated_utc": "2026-05-31T19:51:34.044285+00:00",
+      "last_event": "clear_messages",
+      "last_reason": "channel=1380977161514782720 amount=7",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 0,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T19:51:34.044285+00:00",
+          "event_type": "clear_messages",
+          "reason": "channel=1380977161514782720 amount=7",
+          "moderator_id": 1123128518377746464,
+          "channel_id": 1380977161514782720,
+          "message_id": null
+        }
+      ]
+    },
+    "670445047115677708": {
+      "user_id": 670445047115677708,
+      "username": "thennyzennie",
+      "display_name": "The Zen Master",
+      "updated_utc": "2026-05-31T20:25:14.450585+00:00",
+      "last_event": "voice_leave",
+      "last_reason": "Left Spicy VC 1",
+      "warn_count": 0,
+      "ban_count": 0,
+      "kick_count": 0,
+      "timeout_applied_count": 0,
+      "timeout_removed_count": 0,
+      "history": [
+        {
+          "timestamp_utc": "2026-05-31T20:22:15.239970+00:00",
+          "event_type": "avatar_change",
+          "reason": "User avatar updated",
+          "moderator_id": null,
+          "channel_id": null,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:22:24.237605+00:00",
+          "event_type": "voice_join",
+          "reason": "Joined Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        },
+        {
+          "timestamp_utc": "2026-05-31T20:25:14.450585+00:00",
+          "event_type": "voice_leave",
+          "reason": "Left Spicy VC 1",
+          "moderator_id": null,
+          "channel_id": 1381000748787171488,
+          "message_id": null
+        }
+      ]
+    }
+  }
+}

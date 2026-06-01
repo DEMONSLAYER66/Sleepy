@@ -1,0 +1,52 @@
+DP logs for SleepCast (1328594228787413044)
+[2026-05-31T18:53:14.302046+00:00] event=message_create user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1340109362949001277 message_id=1510717812644118690 reason=tesst
+[2026-05-31T18:53:24.822841+00:00] event=message_edit user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1340109362949001277 message_id=1510717812644118690 reason=Before: tesst
+After: test
+[2026-05-31T19:16:02.884124+00:00] event=message_edit user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1340109362949001277 message_id=1510723524443111504 reason=Before: test
+After: testww
+[2026-05-31T19:16:27.594997+00:00] event=message_delete user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1340109362949001277 message_id=1510723524443111504 reason=testww
+[2026-05-31T19:17:37.729380+00:00] event=channel_create user_id=None moderator_id=None target_id=None channel_id=1510723951276589176 message_id=None reason=test (1510723951276589176)
+[2026-05-31T19:17:37.765946+00:00] event=channel_create_audit user_id=None moderator_id=1123128518377746464 target_id=1510723951276589176 channel_id=None message_id=None reason=No reason provided
+[2026-05-31T19:18:02.609867+00:00] event=channel_delete_audit user_id=None moderator_id=1123128518377746464 target_id=1510723951276589176 channel_id=None message_id=None reason=No reason provided
+[2026-05-31T19:18:02.743515+00:00] event=channel_delete user_id=None moderator_id=None target_id=None channel_id=1510723951276589176 message_id=None reason=test (1510723951276589176)
+[2026-05-31T19:27:50.212864+00:00] event=voice_join user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T19:28:10.617286+00:00] event=voice_leave user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T19:28:42.417661+00:00] event=voice_join user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T19:41:48.015611+00:00] event=voice_leave user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T19:42:13.341579+00:00] event=voice_join user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T19:43:41.792731+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T19:44:24.241043+00:00] event=member_update user_id=None moderator_id=1123128518377746464 target_id=1510508298141700217 channel_id=None message_id=None reason=No reason provided
+[2026-05-31T19:44:24.465456+00:00] event=voice_server_deafen user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=None message_id=None reason=server_deaf=True
+[2026-05-31T19:49:46.948085+00:00] event=roles_removed user_id=810540985032900648 moderator_id=None target_id=810540985032900648 channel_id=None message_id=None reason=Musico
+[2026-05-31T19:49:47.111596+00:00] event=member_remove user_id=810540985032900648 moderator_id=None target_id=810540985032900648 channel_id=None message_id=None reason=Member left server
+[2026-05-31T19:49:47.230039+00:00] event=kick user_id=None moderator_id=1123128518377746464 target_id=810540985032900648 channel_id=None message_id=None reason=No reason provided
+[2026-05-31T19:51:21.073005+00:00] event=spam_detection user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1380977161514782720 message_id=1510732438006136923 reason=User sent 7 messages in 8 seconds.
+[2026-05-31T19:51:34.007881+00:00] event=clear_messages user_id=None moderator_id=1123128518377746464 target_id=1380977161514782720 channel_id=1380977161514782720 message_id=None reason=channel=1380977161514782720 amount=7
+[2026-05-31T19:53:10.378132+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T19:58:43.588708+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:01:48.952434+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:03:19.273658+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:04:57.990462+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:06:12.273085+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:11:56.578789+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:13:17.070832+00:00] event=voice_leave user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:14:59.860171+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:16:29.611914+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:16:39.267352+00:00] event=voice_leave user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:17:04.051910+00:00] event=voice_leave user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:17:17.661604+00:00] event=voice_join user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:17:47.379957+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:22:15.201314+00:00] event=avatar_change user_id=670445047115677708 moderator_id=None target_id=670445047115677708 channel_id=None message_id=None reason=User avatar updated
+[2026-05-31T20:22:24.203270+00:00] event=voice_join user_id=670445047115677708 moderator_id=None target_id=670445047115677708 channel_id=1381000748787171488 message_id=None reason=Joined Spicy VC 1
+[2026-05-31T20:22:32.151933+00:00] event=voice_disconnect user_id=None moderator_id=1123128518377746464 target_id=None channel_id=None message_id=None reason=No reason provided
+[2026-05-31T20:22:32.187940+00:00] event=voice_leave user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:22:34.952556+00:00] event=voice_self_mute user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=None message_id=None reason=self_mute=False
+[2026-05-31T20:24:04.388210+00:00] event=voice_stream user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=None message_id=None reason=streaming=True
+[2026-05-31T20:25:14.408994+00:00] event=voice_leave user_id=670445047115677708 moderator_id=None target_id=670445047115677708 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:25:21.255072+00:00] event=voice_leave user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1381000748787171488 message_id=None reason=Left Spicy VC 1
+[2026-05-31T20:35:50.710881+00:00] event=voice_join user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1380978499010957422 message_id=None reason=Joined Sleepy VC 1
+[2026-05-31T20:36:03.251347+00:00] event=voice_leave user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=1380978499010957422 message_id=None reason=Left Sleepy VC 1
+[2026-06-01T01:16:18.558767+00:00] event=voice_join user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1380978499010957422 message_id=None reason=Joined Sleepy VC 1
+[2026-06-01T01:17:29.900764+00:00] event=voice_self_mute user_id=1123128518377746464 moderator_id=None target_id=1123128518377746464 channel_id=None message_id=None reason=self_mute=True
+[2026-06-01T01:22:51.966761+00:00] event=voice_leave user_id=1510508298141700217 moderator_id=None target_id=1510508298141700217 channel_id=1380978499010957422 message_id=None reason=Left Sleepy VC 1
+[2026-06-01T01:22:52.051728+00:00] event=voice_disconnect user_id=None moderator_id=1123128518377746464 target_id=None channel_id=None message_id=None reason=No reason provided

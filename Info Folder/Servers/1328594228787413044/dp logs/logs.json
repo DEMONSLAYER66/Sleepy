@@ -1,0 +1,567 @@
+{
+  "guild_id": 1328594228787413044,
+  "guild_name": "SleepCast",
+  "updated_utc": "2026-06-01T01:22:52.051728+00:00",
+  "entries": [
+    {
+      "timestamp_utc": "2026-05-31T18:53:14.302046+00:00",
+      "event_type": "message_create",
+      "reason": "tesst",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1340109362949001277,
+      "message_id": 1510717812644118690,
+      "target_id": 1123128518377746464,
+      "metadata": {
+        "attachments": 0,
+        "embeds": 0,
+        "stickers": 0,
+        "mentions": 0,
+        "links": 0
+      }
+    },
+    {
+      "timestamp_utc": "2026-05-31T18:53:24.822841+00:00",
+      "event_type": "message_edit",
+      "reason": "Before: tesst\nAfter: test",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1340109362949001277,
+      "message_id": 1510717812644118690,
+      "target_id": 1123128518377746464,
+      "metadata": {
+        "before_links": 0,
+        "after_links": 0
+      }
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:16:02.884124+00:00",
+      "event_type": "message_edit",
+      "reason": "Before: test\nAfter: testww",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1340109362949001277,
+      "message_id": 1510723524443111504,
+      "target_id": 1123128518377746464,
+      "metadata": {
+        "before_links": 0,
+        "after_links": 0
+      }
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:16:27.594997+00:00",
+      "event_type": "message_delete",
+      "reason": "testww",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1340109362949001277,
+      "message_id": 1510723524443111504,
+      "target_id": 1123128518377746464,
+      "metadata": {
+        "attachments": 0,
+        "embeds": 0,
+        "stickers": 0,
+        "mentions": 0,
+        "links": 0
+      }
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:17:37.729380+00:00",
+      "event_type": "channel_create",
+      "reason": "test (1510723951276589176)",
+      "user_id": null,
+      "moderator_id": null,
+      "channel_id": 1510723951276589176,
+      "message_id": null,
+      "target_id": null,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:17:37.765946+00:00",
+      "event_type": "channel_create_audit",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1510723951276589176,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:18:02.609867+00:00",
+      "event_type": "channel_delete_audit",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1510723951276589176,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:18:02.743515+00:00",
+      "event_type": "channel_delete",
+      "reason": "test (1510723951276589176)",
+      "user_id": null,
+      "moderator_id": null,
+      "channel_id": 1510723951276589176,
+      "message_id": null,
+      "target_id": null,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:27:50.212864+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:28:10.617286+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:28:42.417661+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:41:48.015611+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:42:13.341579+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:43:41.792731+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:44:24.241043+00:00",
+      "event_type": "member_update",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:44:24.465456+00:00",
+      "event_type": "voice_server_deafen",
+      "reason": "server_deaf=True",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:49:46.948085+00:00",
+      "event_type": "roles_removed",
+      "reason": "Musico",
+      "user_id": 810540985032900648,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 810540985032900648,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:49:47.111596+00:00",
+      "event_type": "member_remove",
+      "reason": "Member left server",
+      "user_id": 810540985032900648,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 810540985032900648,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:49:47.230039+00:00",
+      "event_type": "kick",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 810540985032900648,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:51:21.073005+00:00",
+      "event_type": "spam_detection",
+      "reason": "User sent 7 messages in 8 seconds.",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1380977161514782720,
+      "message_id": 1510732438006136923,
+      "target_id": 1123128518377746464,
+      "metadata": {
+        "messages_in_window": 7,
+        "window_seconds": 8
+      }
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:51:34.007881+00:00",
+      "event_type": "clear_messages",
+      "reason": "channel=1380977161514782720 amount=7",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": 1380977161514782720,
+      "message_id": null,
+      "target_id": 1380977161514782720,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:53:10.378132+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T19:58:43.588708+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:01:48.952434+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:03:19.273658+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:04:57.990462+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:06:12.273085+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:11:56.578789+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:13:17.070832+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:14:59.860171+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:16:29.611914+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:16:39.267352+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:17:04.051910+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:17:17.661604+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:17:47.379957+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:22:15.201314+00:00",
+      "event_type": "avatar_change",
+      "reason": "User avatar updated",
+      "user_id": 670445047115677708,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 670445047115677708,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:22:24.203270+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Spicy VC 1",
+      "user_id": 670445047115677708,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 670445047115677708,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:22:32.151933+00:00",
+      "event_type": "voice_disconnect",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": null,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:22:32.187940+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:22:34.952556+00:00",
+      "event_type": "voice_self_mute",
+      "reason": "self_mute=False",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:24:04.388210+00:00",
+      "event_type": "voice_stream",
+      "reason": "streaming=True",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:25:14.408994+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 670445047115677708,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 670445047115677708,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:25:21.255072+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Spicy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1381000748787171488,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:35:50.710881+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Sleepy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1380978499010957422,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-05-31T20:36:03.251347+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Sleepy VC 1",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": 1380978499010957422,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-06-01T01:16:18.558767+00:00",
+      "event_type": "voice_join",
+      "reason": "Joined Sleepy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1380978499010957422,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-06-01T01:17:29.900764+00:00",
+      "event_type": "voice_self_mute",
+      "reason": "self_mute=True",
+      "user_id": 1123128518377746464,
+      "moderator_id": null,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": 1123128518377746464,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-06-01T01:22:51.966761+00:00",
+      "event_type": "voice_leave",
+      "reason": "Left Sleepy VC 1",
+      "user_id": 1510508298141700217,
+      "moderator_id": null,
+      "channel_id": 1380978499010957422,
+      "message_id": null,
+      "target_id": 1510508298141700217,
+      "metadata": {}
+    },
+    {
+      "timestamp_utc": "2026-06-01T01:22:52.051728+00:00",
+      "event_type": "voice_disconnect",
+      "reason": "No reason provided",
+      "user_id": null,
+      "moderator_id": 1123128518377746464,
+      "channel_id": null,
+      "message_id": null,
+      "target_id": null,
+      "metadata": {}
+    }
+  ]
+}
